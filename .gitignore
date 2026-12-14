@@ -4,3 +4,5 @@ out.log
 err.log
 build.log
 *.blockmap
+
+tunnel.*
