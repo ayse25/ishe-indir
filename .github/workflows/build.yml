@@ -11,14 +11,15 @@ on:
 jobs:
   derle:
     strategy:
+      fail-fast: false
       matrix:
         include:
           - os: windows-latest
             ad: windows
-            komut: npx electron-builder --win nsis --x64
+            komut: npx electron-builder --win nsis --x64 --publish never
           - os: macos-14
             ad: macos
-            komut: npx electron-builder --mac dmg zip --x64 --arm64
+            komut: npx electron-builder --mac dmg zip --x64 --arm64 --publish never
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
