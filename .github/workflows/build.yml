@@ -22,7 +22,7 @@ jobs:
           # zaten imza/noter adimi basindan itibaren yok).
           - os: ubuntu-latest
             ad: macos
-            komut: npx electron-builder --mac dmg zip --x64 --arm64 --publish never
+            komut: npx electron-builder --mac zip --x64 --arm64 --publish never
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
